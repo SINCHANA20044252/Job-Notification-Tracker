@@ -1,0 +1,39 @@
+/* 
+  KodNest Premium Build System - Design Tokens
+  STRICT ENFORCEMENT: 4 Colors Max, Fixed Spacing, No White.
+*/
+
+:root {
+  /* 
+     COLOR SYSTEM (Max 4 distinct colors + transparent derivatives)
+     1. Background: #F7F6F3
+     2. Text Details: #111111
+     3. Accent: #8B0000
+     4. Status/Secondary: #2E5A34 (Muted Green) - Used for success. Warning can be handled via context or Accent.
+  */
+  --color-bg: #F7F6F3;
+  --color-text-primary: #111111;
+  --color-accent: #8B0000;
+
+  /* Using opacity for borders/secondary text to avoid new color definitions */
+  --color-border: rgba(17, 17, 17, 0.1);
+  --color-text-secondary: rgba(17, 17, 17, 0.6);
+
+  /* Functional Colors */
+  --color-success: #2E5A34;
+  /* Warning will share strict palette or use text-secondary with icon */
+
+  /* Typography */
+  --font-serif: 'Spectral', serif;
+  --font-sans: 'Inter', sans-serif;
+
+  /* Spacing System (Strict: 8, 16, 24, 40, 64) */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+
+  /* Transitions */
+  --transition-normal: 200ms ease-in-out;
+}

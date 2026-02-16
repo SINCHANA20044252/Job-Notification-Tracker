@@ -1,0 +1,79 @@
+/* 
+  KodNest Premium Build System - Layout Styles
+*/
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    max-width: 1440px;
+    /* Constrain max width for large screens */
+    margin: 0 auto;
+}
+
+/* Global Layout Structure */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-sm) var(--space-md);
+    background-color: var(--color-bg);
+    /* Enforced: No White */
+    border-bottom: 1px solid var(--color-border);
+}
+
+.context-header {
+    padding: var(--space-lg) var(--space-md);
+    background-color: var(--color-bg);
+}
+
+.main-workspace {
+    display: flex;
+    flex: 1;
+    /* Take remaining height */
+    overflow: hidden;
+    /* Prevent full page scroll if inner content scrolls */
+}
+
+.primary-panel {
+    flex: 7;
+    /* 70% width */
+    padding: var(--space-md);
+    overflow-y: auto;
+    border-right: 1px solid var(--color-border);
+    background-color: var(--color-bg);
+    /* Enforced: No White */
+}
+
+.secondary-panel {
+    flex: 3;
+    /* 30% width */
+    padding: var(--space-md);
+    overflow-y: auto;
+    background-color: var(--color-bg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.proof-footer {
+    padding: var(--space-sm) var(--space-md);
+    background-color: var(--color-bg);
+    /* Enforced: No White */
+    border-top: 1px solid var(--color-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.proof-checklist {
+    display: flex;
+    gap: var(--space-md);
+}
+
+.checklist-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: 14px;
+}

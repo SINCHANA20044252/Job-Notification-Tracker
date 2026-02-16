@@ -1,0 +1,130 @@
+/* 
+  KodNest Premium Build System - Component Styles
+  STRICT ENFORCEMENT
+*/
+
+/* Buttons */
+.btn {
+    padding: 10px 20px;
+    border-radius: 2px;
+    /* Sharper, "Serious" feel */
+    font-weight: 500;
+    transition: all var(--transition-normal);
+    border: 1px solid transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+    font-family: var(--font-sans);
+}
+
+.btn-primary {
+    background-color: var(--color-accent);
+    color: #F7F6F3;
+    /* Using BG color for contrast text, practically white but cohesive */
+    border-color: var(--color-accent);
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+    /* No color shift, just opacity for calm interaction */
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-text-primary);
+    border-color: var(--color-text-primary);
+    /* Stronger border for visibility without grey */
+}
+
+.btn-secondary:hover {
+    background-color: rgba(17, 17, 17, 0.05);
+    /* Black with low opacity */
+}
+
+/* Inputs */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-md);
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 2px;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    transition: border-color var(--transition-normal);
+    background-color: transparent;
+    /* No White Backgrounds */
+    color: var(--color-text-primary);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: var(--color-text-primary);
+}
+
+/* Cards */
+.card {
+    background-color: transparent;
+    /* No White */
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    padding: var(--space-md);
+    /* No shadows */
+}
+
+/* Status Badges */
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: 1px solid currentColor;
+    /* Outlined style to avoid new background colors */
+    background-color: transparent;
+}
+
+.status-badge.in-progress {
+    color: var(--color-text-secondary);
+    /* Using secondary text instead of amber */
+    border-color: var(--color-border);
+}
+
+.status-badge.shipped {
+    color: var(--color-success);
+    border-color: var(--color-success);
+}
+
+/* Progress Indicator */
+.progress-indicator {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    font-size: 18px;
+    /* Confident size */
+    color: var(--color-text-primary);
+}
+
+/* Helper Text */
+.helper-text,
+.step-explanation p,
+.input-group span {
+    color: var(--color-text-secondary);
+}
